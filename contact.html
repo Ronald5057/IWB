@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Contact - IWB PTY LTD</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+	
+	<nav>
+		<ol>
+			<li><a href="index.html">Home</a></li>
+			<li><a href="services.html">Services</a></li>
+			<li><a href="contact.html">Contact</a></li>
+		</ol>
+	</nav>
+
+	<img src="logo.jfif" alt="IWB Logo">
+	<h1>IWB PTY LTD</h1>
+
+	<section class="hero">
+		<h1>Contact Us</h1>
+		<h4>We would love to hear from you!</h4>
+	</section>
+
+	<section class="content">
+		<h4>Get In Touch</h4>
+		<p>If you have any questions, inquiries, or want to learn more about our programs, please feel free to reach out. We are here to assist you.</p>
+		
+		<form action="submit_contact.php" method="POST">
+			<label for="name">Your Name:</label>
+			<input type="text" id="name" name="name" required><br><br>
+
+			<label for="email">Your Email:</label>
+			<input type="email" id="email" name="email" required><br><br>
+
+			<label for="message">Your Message:</label><br>
+			<textarea id="message" name="message" rows="5" required></textarea><br><br>
+
+			<input type="submit" value="Send Message">
+		</form>
+	</section>
+
+	<section class="address">
+		<h4>Our Office</h4>
+		<p>123 Business Street, City, Country</p>
+		<p>Phone: +123-456-7890</p>
+		<p>Email: contact@iwbptyltd.com</p>
+	</section>
+
+</body>
+</html>
